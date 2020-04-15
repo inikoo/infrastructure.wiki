@@ -6,3 +6,8 @@ From a 18.04 Ubuntu
 * `mkfs.xfs -f -i size=512 /dev/sda3`
 *  echo "/dev/sda3 /export/sda3 xfs defaults 0 0"  >> /etc/fstab
 *  mkdir -p /export/sda3 ; mount -a ; mkdir -p /export/sda3/brick
+* apt install software-properties-common
+* add-apt-repository ppa:gluster/glusterfs-7
+* apt update
+* apt install glusterfs-server
+* gluster peer probe [name of all othe nodes e.h. node1]
