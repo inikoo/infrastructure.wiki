@@ -11,3 +11,7 @@ From a 18.04 Ubuntu
 * apt update
 * apt install glusterfs-server
 * gluster peer probe [name of all othe nodes e.h. node1]
+
+***
+
+* sudo gluster volume create au_0 replica 3 arbiter 1 node4:/export/sda3/b1 node6:/export/sda3/b1 node5:/export/sda3/b1
