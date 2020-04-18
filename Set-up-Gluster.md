@@ -15,3 +15,12 @@ From a 18.04 Ubuntu
 ***
 
 * sudo gluster volume create au_0 replica 3 arbiter 1 node4:/export/sda3/b1 node6:/export/sda3/b1 node5:/export/sda3/b1
+
+* gluster volume start au_0
+
+***
+Client set up
+
+* mkdir -p /mnt/glusterfs
+
+* mount -t glusterfs -o backupvolfile-server=node6,use-readdirp=no,log-level=WARNING,log-file=/var/log/gluster.log node4:/au_0 /mnt/glusterfs
