@@ -1,6 +1,8 @@
 * a2enmod proxy_wstunnel
 * a2enmod proxy_http
 * a2enmod remoteip
+*  a2enmod rewrite
+
 
 in php.ini
 session.save_handler = memcache
