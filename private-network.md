@@ -14,6 +14,7 @@ geko:~/ansible-tinc$ ansible-playbook site.yml
 ***
 in /etc/hosts
 `_Public_Ip_ _Public_Name_`
+
 `10.0.0._x_ ha ` 
 
 ***
