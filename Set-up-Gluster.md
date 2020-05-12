@@ -16,6 +16,8 @@ From a 18.04 Ubuntu
 
 * sudo gluster volume create au_0 replica 3 arbiter 1 node4:/export/sda3/b1 node6:/export/sda3/b1 node5:/export/sda3/b1
 
+gluster volume create au2 disperse-data 4 redundancy 2 node2:/export/sda3/brick node3:/export/sda3/brick node4:/export/sda3/brick node2:/export/sda4/brick node3:/export/sda4/brick node4:/export/sda4/brick
+
 * gluster volume start au_0
 
 ***
