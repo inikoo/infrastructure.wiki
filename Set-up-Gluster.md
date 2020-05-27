@@ -22,6 +22,6 @@ gluster volume create au disperse-data 4 redundancy 2 10.0.0.1:/gbrick1/au 10.0.
 ***
 Client set up
 
-* mkdir -p /mnt/glusterfs
+* mkdir /data
 
-* mount -t glusterfs -o backupvolfile-server=node6,use-readdirp=no,log-level=WARNING,log-file=/var/log/gluster.log node4:/au_0 /mnt/glusterfs
+* mount -t glusterfs -o backupvolfile-server=10.,use-readdirp=no,log-level=WARNING,log-file=/var/log/gluster.log node4:/au_0 /mnt/glusterfs
