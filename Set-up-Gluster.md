@@ -17,7 +17,7 @@ From a 18.04 Ubuntu
 
 
 gluster volume create au disperse-data 4 redundancy 2 10.0.0.1:/gbrick1/au 10.0.0.2:/gbrick1/au 10.0.0.3:/gbrick1/au 10.0.0.1:/gbrick2/au 10.0.0.2:/gbrick2/au 10.0.0.3:/gbrick2/au
-* gluster volume start au_0
+* gluster volume start au
 
 ***
 Client set up
