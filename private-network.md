@@ -1,3 +1,10 @@
+
+/etc/netplan/01-netcfg.yaml 
+
+    enp1s0: 
+      addresses:
+        - 10.0.0.1/24	
+
 Install tinc using 
 geko:~/ansible-tinc$ ansible-playbook site.yml
 
