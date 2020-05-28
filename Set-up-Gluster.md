@@ -25,5 +25,8 @@ gluster volume create au disperse-data 4 redundancy 2 10.0.0.1:/g1/brick 10.0.0.
 Client set up
 
 * mkdir /data
-
-* mount -t glusterfs 10.0.0.1:/au /mnt/data
+***
+* Add to /etc/fstab
+`
+10.0.0.1:/au /data glusterfs defaults,_netdev 0 0
+`
