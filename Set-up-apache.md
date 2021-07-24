@@ -11,3 +11,23 @@ upload_max_filesize = 10M
 session.gc_maxlifetime = 86400
 
 
+php7.4/bionic,bionic 7.4.21-1+ubuntu18.04.1+deb.sury.org+1 all [upgradable from: 7.4.9-1+ubuntu18.04.1+deb.sury.org+1]
+php7.4-cli/bionic 7.4.21-1+ubuntu18.04.1+deb.sury.org+1 amd64 [upgradable from: 7.4.16-1+ubuntu18.04.1+deb.sury.org+1]
+php7.4-common/bionic 7.4.21-1+ubuntu18.04.1+deb.sury.org+1 amd64 [upgradable from: 7.4.16-1+ubuntu18.04.1+deb.sury.org+1]
+php7.4-curl/bionic 7.4.21-1+ubuntu18.04.1+deb.sury.org+1 amd64 [upgradable from: 7.4.16-1+ubuntu18.04.1+deb.sury.org+1]
+php7.4-dev/bionic 7.4.21-1+ubuntu18.04.1+deb.sury.org+1 amd64 [upgradable from: 7.4.16-1+ubuntu18.04.1+deb.sury.org+1]
+php7.4-fpm/bionic 7.4.21-1+ubuntu18.04.1+deb.sury.org+1 amd64 [upgradable from: 7.4.16-1+ubuntu18.04.1+deb.sury.org+1]
+php7.4-gd/bionic 7.4.21-1+ubuntu18.04.1+deb.sury.org+1 amd64 [upgradable from: 7.4.16-1+ubuntu18.04.1+deb.sury.org+1]
+php7.4-intl/bionic 7.4.21-1+ubuntu18.04.1+deb.sury.org+1 amd64 [upgradable from: 7.4.16-1+ubuntu18.04.1+deb.sury.org+1]
+php7.4-json/bionic 7.4.21-1+ubuntu18.04.1+deb.sury.org+1 amd64 [upgradable from: 7.4.16-1+ubuntu18.04.1+deb.sury.org+1]
+php7.4-mbstring/bionic 7.4.21-1+ubuntu18.04.1+deb.sury.org+1 amd64 [upgradable from: 7.4.16-1+ubuntu18.04.1+deb.sury.org+1]
+php7.4-mysql/bionic 7.4.21-1+ubuntu18.04.1+deb.sury.org+1 amd64 [upgradable from: 7.4.16-1+ubuntu18.04.1+deb.sury.org+1]
+php7.4-opcache/bionic 7.4.21-1+ubuntu18.04.1+deb.sury.org+1 amd64 [upgradable from: 7.4.16-1+ubuntu18.04.1+deb.sury.org+1]
+php7.4-pgsql/bionic 7.4.21-1+ubuntu18.04.1+deb.sury.org+1 amd64 [upgradable from: 7.4.16-1+ubuntu18.04.1+deb.sury.org+1]
+php7.4-readline/bionic 7.4.21-1+ubuntu18.04.1+deb.sury.org+1 amd64 [upgradable from: 7.4.16-1+ubuntu18.04.1+deb.sury.org+1]
+php7.4-soap/bionic 7.4.21-1+ubuntu18.04.1+deb.sury.org+1 amd64 [upgradable from: 7.4.16-1+ubuntu18.04.1+deb.sury.org+1]
+php7.4-tidy/bionic 7.4.21-1+ubuntu18.04.1+deb.sury.org+1 amd64 [upgradable from: 7.4.16-1+ubuntu18.04.1+deb.sury.org+1]
+php7.4-xml/bionic 7.4.21-1+ubuntu18.04.1+deb.sury.org+1 amd64 [upgradable from: 7.4.16-1+ubuntu18.04.1+deb.sury.org+1]
+php7.4-xmlrpc/bionic 7.4.21-1+ubuntu18.04.1+deb.sury.org+1 amd64 [upgradable from: 7.4.16-1+ubuntu18.04.1+deb.sury.org+1]
+php7.4-zip/bionic 7.4.21-1+ubuntu18.04.1+deb.sury.org+1 amd64 [upgradable from: 7.4.16-1+ubuntu18.04.1+deb.sury.org+1]
+proxysql/unknown 2.0.18 amd64 [upgradable from: 2.0.12]
